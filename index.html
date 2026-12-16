@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#176b61"><meta name="description" content="تاجر ويب - أنشئ وأدر متجرك الإلكتروني بسهولة"><title>تاجر ويب</title><style>@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap');:root{--ink:#172b3a;--muted:#718096;--bg:#f4f7f8;--line:#e5ecee;--accent:#176b61;--gold:#d9a441;--radius:20px}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:'Cairo',sans-serif}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}button,a.btn{cursor:pointer}.wrap{width:min(1120px,92%);margin:auto}.top,.store-nav{height:78px;display:flex;align-items:center;justify-content:space-between;padding:0 max(4%,calc((100% - 1120px)/2));background:#fff;border-bottom:1px solid var(--line)}.top>div{display:flex;gap:18px;align-items:center}.brand{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:800}.logo{display:grid;place-items:center;width:38px;height:38px;background:var(--accent);color:#fff;border-radius:13px}.btn{display:inline-flex;justify-content:center;align-items:center;border:0;background:var(--accent);color:#fff;padding:11px 20px;border-radius:12px;font-weight:700;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.ghost{background:#edf4f2;color:var(--accent)}.btn.full{width:100%;margin-top:8px}.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center;padding-top:82px;padding-bottom:78px}.eyebrow{color:var(--accent);font-weight:800;font-size:13px}.hero h1{font-size:clamp(36px,5vw,58px);line-height:1.35;margin:14px 0}.hero h1 em{font-style:normal;color:var(--accent)}.lead{font-size:18px;line-height:2;color:var(--muted)}.actions,.trust{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:24px}.trust{font-size:13px;color:var(--muted)}.hero-card{background:white;border:1px solid var(--line);border-radius:28px;padding:18px;box-shadow:0 25px 70px #1c435012;transform:rotate(-1deg)}.mock-head,.row-between{display:flex;justify-content:space-between;align-items:center;gap:15px}.mock-banner{margin-top:18px;border-radius:20px;padding:35px 25px;background:linear-gradient(130deg,#174c49,#248d79);color:white;min-height:200px}.mock-banner h2{font-size:30px;margin:8px 0}.mock-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}.mock-grid div{background:#f5f8f8;border-radius:14px;padding:15px;display:grid;gap:5px}.mock-grid small{color:var(--muted)}.pill{display:inline-flex;background:#e8f4ef;color:var(--accent);border-radius:30px;padding:6px 12px;font-size:12px;font-weight:700}.section{padding:45px 0 65px}.section-title{text-align:center;margin-bottom:28px}.section-title h2{font-size:32px;margin:8px}.section-title p,.muted{color:var(--muted)}.features{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:23px;box-shadow:0 8px 28px #183b4b08}.features i{font-size:27px}.features p,.plans p{color:var(--muted);line-height:1.9}.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.plans strong{display:block;font-size:27px;margin:12px 0}.plans small{font-size:13px}.featured{border:2px solid var(--accent)}.footer{padding:30px 0;text-align:center;color:var(--muted)}.auth{min-height:calc(100vh - 80px);display:grid;place-items:center;padding:35px 0}.form{width:min(480px,100%)}.form h1{margin-top:5px}label{display:grid;gap:7px;margin:14px 0;font-weight:700;font-size:14px}input,textarea,select{width:100%;border:1px solid #dce5e7;background:#fff;border-radius:11px;padding:11px 13px;outline:none;color:var(--ink)}input:focus,textarea:focus,select:focus{border-color:var(--accent);box-shadow:0 0 0 3px #176b6115}.msg{color:var(--accent);font-size:13px;min-height:20px}.text-btn{border:0;background:none;color:var(--accent);padding:12px 0}.workspace{padding:35px 0 70px}.welcome{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}.welcome h1{margin:5px 0}.welcome p{color:var(--muted)}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:22px}.stat{background:#fff;border:1px solid var(--line);padding:18px;border-radius:16px}.stat b{display:block;font-size:27px;color:var(--accent)}.stat span{font-size:13px;color:var(--muted)}.tabs{display:flex;gap:8px;overflow:auto;margin:20px 0}.tab{white-space:nowrap;border:0;background:#e9efef;color:#566875;padding:11px 18px;border-radius:11px}.tab.active{background:var(--accent);color:white}.tab-panel{display:grid;gap:18px}.two-col{grid-template-columns:1fr 1fr}.compact{gap:12px}.preview{margin-top:15px;padding:22px;border-radius:18px;background:var(--accent);color:white;text-align:center;font-size:20px;font-weight:800}.form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0 15px}.wide{grid-column:1/-1}.list{display:grid;gap:10px}.product-row{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:12px 0}.danger{border:0;background:#fff0ef;color:#b33b35;padding:8px 12px;border-radius:9px}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:700px}th,td{text-align:right;padding:13px 10px;border-bottom:1px solid var(--line);font-size:13px}th{color:var(--muted)}.search{max-width:280px}.store-main{padding-bottom:60px}.store-hero{padding:45px 28px;margin:28px 0;background:linear-gradient(120deg,#174c49,#248d79);color:#fff;border-radius:24px}.store-hero .eyebrow{color:#c6eee0}.store-hero h1{font-size:35px;margin:8px 0}.store-hero p{opacity:.85}.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px;margin-top:18px}.item{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;padding:13px}.item img{width:100%;height:170px;object-fit:cover;border-radius:13px;background:#f2f5f5}.item h3{margin:10px 0 4px}.item p{color:var(--muted);font-size:13px;min-height:35px}.item strong{display:block;margin:10px 0;color:var(--accent)}.store-nav{position:sticky;top:0;z-index:2}.store-nav .brand{max-width:55%;overflow:hidden}.store-nav .btn{font-size:13px}.stats:empty{display:none}@media(max-width:800px){.hero{grid-template-columns:1fr;gap:30px;padding-top:45px}.features{grid-template-columns:repeat(2,1fr)}.product-grid{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:repeat(2,1fr)}.two-col{grid-template-columns:1fr}.plans{grid-template-columns:1fr}.top{padding:0 4%}.top>div{gap:8px}.top>div>a:not(.btn){display:none}}@media(max-width:480px){.features{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.wide{grid-column:auto}.welcome{align-items:flex-start;flex-direction:column}.product-grid{gap:10px}.item img{height:130px}.store-nav{padding:0 4%}.store-nav .btn{padding:9px 10px}}
+
+[hidden]{display:none!important}dialog::backdrop{background:#102a2a88}dialog{max-height:90vh;overflow:auto}button:disabled{opacity:.55;cursor:not-allowed}
+</style></head>
+<body><main class="wrap auth"><div class="panel">جار تحميل تاجر ويب...</div></main>
+<script type="module">
+import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
+const SUPABASE_URL = "https://wsxhlwwlkyvmuimdoqtn.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_eVNfhKXT5CQkTCuYegibOg_1dYS7mle";
+const PLATFORM_OWNER_EMAIL = "eshramahmed080@gmail.com";
+
+const ready = !SUPABASE_URL.includes("YOUR_") && !SUPABASE_ANON_KEY.includes("YOUR_");
+const db = ready ? createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
+const $ = id => document.getElementById(id);
+const msg = (id, t) => { if ($(id)) $(id).textContent = t || ""; };
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+async function need() {
+  if (!db) {
+    alert("أضف رابط Supabase ومفتاح anon في config.js ثم أعد رفع الملفات.");
+    return false;
+  }
+  return true;
+}
+async function current() {
+  if (!await need()) return null;
+  const { data, error } = await db.auth.getSession();
+  if (error || !data.session) return null;
+  return data.session;
+}
+function slugify(s) {
+  return s.toLowerCase().trim().replace(/[^a-z0-9؀-ۿ]+/g, "-").replace(/^-|-$/g, "").slice(0, 50) || "my-store";
+}
+async function getStore(uid) {
+  const { data, error } = await db.from("stores").select("*").eq("owner_id", uid).maybeSingle();
+  if (error) throw error;
+  return data;
+}
+
+async function bootAuth() {
+  if ($("loginForm")) $("loginForm").onsubmit = async e => {
+    e.preventDefault();
+    if (!await need()) return;
+    const { data: loginData, error } = await db.auth.signInWithPassword({ email: $("email").value.trim(), password: $("password").value });
+    if (error) {
+      msg("msg", error.message);
+      return;
+    }
+    // اقرأ رتبة الحساب بعد تسجيل الدخول لتوجيه مالك المنصة إلى لوحة الأدمن.
+    const { data: profile, error: profileError } = await db
+      .from("profiles")
+      .select("role")
+      .eq("id", loginData.user.id)
+      .maybeSingle();
+    if (profileError) {
+      msg("msg", "تم تسجيل الدخول، لكن تعذر قراءة صلاحية الحساب: " + profileError.message);
+      return;
+    }
+    location.hash = profile?.role === "admin" ? "#admin" : "#dashboard";
+  };
+
+  if ($("signupForm")) $("signupForm").onsubmit = async e => {
+    e.preventDefault();
+    if (!await need()) return;
+    const { data, error } = await db.auth.signUp({
+      email: $("email").value.trim(),
+      password: $("password").value,
+      options: { data: { full_name: $("name").value, store_name: $("storeName").value, phone: $("phone").value } }
+    });
+    if (error) {
+      msg("msg", error.message);
+      return;
+    }
+    msg("msg", data.session ? "تم إنشاء الحساب." : "تم إنشاء الحساب؛ راجع بريدك لتأكيده ثم سجّل الدخول.");
+  };
+
+  if ($("forgot")) $("forgot").onclick = async () => {
+    if (!await need()) return;
+    const email = $("email").value.trim();
+    if (!email) {
+      msg("msg", "اكتب بريدك الإلكتروني أولاً.");
+      return;
+    }
+    const { error } = await db.auth.resetPasswordForEmail(email, {
+      redirectTo: new URL(location.pathname, location.href).href
+    });
+    msg("msg", error ? error.message : "لو البريد مسجل، ستصلك رسالة إعادة تعيين كلمة المرور.");
+  };
+}
+
+async function bootDashboard() {
+  const s = await current();
+  if (!s) { location.hash = "#login"; return; }
+  const uid = s.user.id;
+  let st;
+  try { st = await getStore(uid); } catch (e) { alert(e.message); return; }
+  const { data: sub } = await db.from("subscriptions").select("*").eq("user_id", uid).maybeSingle();
+
+  $("welcome").textContent = "أهلاً " + (s.user.user_metadata.full_name || "بك");
+  $("sname").value = st?.name || s.user.user_metadata.store_name || "";
+  $("sdesc").value = st?.description || "";
+  $("sphone").value = st?.whatsapp || s.user.user_metadata.phone || "";
+  $("sslug").value = st?.slug || slugify($("sname").value);
+  $("scolor").value = st?.theme_color || "#176b61";
+  $("ssecondary").value = st?.secondary_color || "#d9a441";
+  $("sfont").value = st?.font_family || "Cairo";
+  $("scards").value = st?.card_style || "rounded";
+  $("sbanner").value = st?.banner_text || "";
+  if (st) {
+    $("storeLink").hidden = false;
+    $("storeLink").href = "#store?slug=" + encodeURIComponent(st.slug);
+  }
+  $("subStatus").textContent = sub ? `الباقة ${sub.plan} • ${sub.status === "active" ? "مفعّلة" : "موقوفة"}` : "لا يوجد اشتراك";
+  $("subscriptionInfo").textContent = sub
+    ? `الباقة: ${sub.plan} — الحالة: ${sub.status} — تنتهي: ${sub.expires_at ? new Date(sub.expires_at).toLocaleDateString("ar-EG") : "غير محدد"}`
+    : "لا يوجد اشتراك مسجل";
+
+  await refreshStats(uid, st);
+  if (st) await loadProducts(st.id);
+  if (st) await loadOrders(st.id);
+
+  $("saveStore").onclick = async () => {
+    const name = $("sname").value.trim();
+    if (!name) { msg("storeMsg", "اكتب اسم المتجر."); return; }
+    const payload = { owner_id: uid, name, slug: slugify($("sslug").value || name), description: $("sdesc").value, whatsapp: $("sphone").value };
+    const q = st ? db.from("stores").update(payload).eq("id", st.id) : db.from("stores").insert(payload);
+    const { error } = await q;
+    if (error) msg("storeMsg", error.message);
+    else { msg("storeMsg", "تم حفظ بيانات المتجر."); location.reload(); }
+  };
+
+  $("saveDesign").onclick = async () => {
+    if (!st) { msg("designMsg", "احفظ بيانات المتجر أولاً."); return; }
+    const { error } = await db.from("stores").update({
+      theme_color: $("scolor").value, secondary_color: $("ssecondary").value,
+      font_family: $("sfont").value, card_style: $("scards").value, banner_text: $("sbanner").value
+    }).eq("id", st.id);
+    msg("designMsg", error ? error.message : "تم حفظ التصميم.");
+    if (!error) applyPreview();
+  };
+  $("scolor").oninput = applyPreview;
+  $("preview").style.background = $("scolor").value;
+
+  $("addProduct").onclick = async () => {
+    if (!st) { msg("productMsg", "احفظ المتجر أولاً."); return; }
+    const name = $("pname").value.trim(), price = Number($("price").value);
+    if (!name || !Number.isFinite(price) || price < 0) { msg("productMsg", "تأكد من اسم المنتج والسعر."); return; }
+    const { error } = await db.from("products").insert({
+      store_id: st.id, name, price, stock: Number($("pstock").value) || 0,
+      category: $("pcategory").value, image_url: $("pimage").value, description: $("pdesc").value
+    });
+    msg("productMsg", error ? error.message : "تمت إضافة المنتج.");
+    if (!error) {
+      ["pname", "price", "pstock", "pcategory", "pimage", "pdesc"].forEach(id => $(id).value = "");
+      await loadProducts(st.id);
+      await refreshStats(uid, st);
+    }
+  };
+  $("refreshOrders").onclick = () => loadOrders(st?.id);
+  $("exportProducts").onclick = () => exportProducts(st?.id);
+  document.querySelectorAll(".tab").forEach(b => b.onclick = () => {
+    document.querySelectorAll(".tab").forEach(x => x.classList.toggle("active", x === b));
+    document.querySelectorAll(".tab-panel").forEach(x => x.hidden = x.id !== b.dataset.tab);
+  });
+}
+
+function applyPreview() {
+  if ($("preview")) $("preview").style.background = $("scolor").value;
+}
+async function refreshStats(uid, st) {
+  const [p, o] = await Promise.all([
+    st ? db.from("products").select("id", { count: "exact", head: true }).eq("store_id", st.id) : Promise.resolve({ count: 0 }),
+    st ? db.from("orders").select("id,total", { count: "exact" }).eq("store_id", st.id) : Promise.resolve({ count: 0, data: [] })
+  ]);
+  $("stats").innerHTML =
+    `<div class="stat"><b>${p.count || 0}</b><span>المنتجات</span></div>` +
+    `<div class="stat"><b>${o.count || 0}</b><span>الطلبات</span></div>` +
+    `<div class="stat"><b>${(o.data || []).reduce((a, x) => a + Number(x.total || 0), 0).toFixed(2)}</b><span>قيمة الطلبات المسجلة ج.م</span></div>` +
+    `<div class="stat"><b>${st ? "متاح" : "غير منشور"}</b><span>حالة المتجر</span></div>`;
+}
+async function loadProducts(storeId) {
+  const { data, error } = await db.from("products").select("*").eq("store_id", storeId).order("created_at", { ascending: false });
+  if (error) { $("products").textContent = error.message; return; }
+  $("products").innerHTML = (data || []).map(p =>
+    `<div class="product-row"><span><b>${esc(p.name)}</b><small> — ${Number(p.price).toFixed(2)} ج.م • مخزون ${p.stock ?? 0}</small></span><button class="danger" data-del="${p.id}">حذف</button></div>`
+  ).join("") || "لا توجد منتجات بعد.";
+  $("products").querySelectorAll("[data-del]").forEach(b => b.onclick = async () => {
+    if (!confirm("حذف المنتج؟")) return;
+    const { error } = await db.from("products").delete().eq("id", b.dataset.del);
+    if (error) alert(error.message); else loadProducts(storeId);
+  });
+}
+async function loadOrders(storeId) {
+  if (!storeId) return;
+  const { data, error } = await db.from("orders").select("*").eq("store_id", storeId).order("created_at", { ascending: false }).limit(100);
+  if (error) { $("orders").innerHTML = `<tr><td colspan="6">${esc(error.message)}</td></tr>`; return; }
+  $("orders").innerHTML = (data || []).map(o =>
+    `<tr><td>${esc(o.customer_name)}</td><td>${esc(o.customer_phone)}</td><td>${Number(o.total).toFixed(2)} ج.م</td><td>${esc(o.status)}</td><td>${new Date(o.created_at).toLocaleDateString("ar-EG")}</td><td><select data-order="${o.id}"><option value="new" ${o.status === "new" ? "selected" : ""}>جديد</option><option value="processing" ${o.status === "processing" ? "selected" : ""}>قيد التجهيز</option><option value="shipped" ${o.status === "shipped" ? "selected" : ""}>تم الشحن</option><option value="completed" ${o.status === "completed" ? "selected" : ""}>مكتمل</option><option value="cancelled" ${o.status === "cancelled" ? "selected" : ""}>ملغي</option></select></td></tr>`
+  ).join("") || '<tr><td colspan="6">لا توجد طلبات بعد.</td></tr>';
+  $("orders").querySelectorAll("[data-order]").forEach(sel => sel.onchange = async () => {
+    const { error } = await db.from("orders").update({ status: sel.value }).eq("id", sel.dataset.order);
+    if (error) alert(error.message);
+  });
+}
+async function exportProducts(storeId) {
+  if (!storeId) return;
+  const { data, error } = await db.from("products").select("name,description,price,stock,category,image_url").eq("store_id", storeId);
+  if (error) { alert(error.message); return; }
+  const csv = ["name,description,price,stock,category,image_url",
+    ...(data || []).map(p => [p.name, p.description, p.price, p.stock, p.category, p.image_url]
+      .map(v => '"' + String(v ?? "").replaceAll('"', '""') + '"').join(","))].join("\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob(["\uFEFF" + csv], { type: "text/csv;charset=utf-8" }));
+  a.download = "tajer-products.csv";
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+async function bootAdmin() {
+  const s = await current();
+  if (!s) { location.hash = "#login"; return; }
+  const { data: profile, error: pe } = await db.from("profiles").select("role").eq("id", s.user.id).single();
+  if (pe || profile?.role !== "admin") {
+    $("users").innerHTML = '<tr><td colspan="7">غير مصرح.\nهذه الصفحة لمالك المنصة فقط.</td></tr>';
+    return;
+  }
+  let rows = [];
+  async function load() {
+    const { data, error } = await db.from("admin_users_view").select("*").order("created_at", { ascending: false });
+    if (error) { $("users").innerHTML = `<tr><td colspan="7">${esc(error.message)}</td></tr>`; return; }
+    rows = data || [];
+    render();
+  }
+  function render() {
+    const q = $("searchUsers").value.trim().toLowerCase();
+    const filtered = rows.filter(u => [u.full_name, u.email, u.store_name].some(v => String(v || "").toLowerCase().includes(q)));
+    $("stats").innerHTML =
+      `<div class="stat"><b>${rows.length}</b><span>إجمالي الحسابات</span></div>` +
+      `<div class="stat"><b>${rows.filter(x => x.subscription_status === "active").length}</b><span>اشتراكات مفعّلة</span></div>` +
+      `<div class="stat"><b>${rows.filter(x => x.subscription_status !== "active").length}</b><span>غير مفعّلين</span></div>` +
+      `<div class="stat"><b>${rows.filter(x => x.role === "admin").length}</b><span>مديرو المنصة</span></div>`;
+    $("users").innerHTML = filtered.map(u =>
+      `<tr><td>${esc(u.full_name || "-")}</td><td>${esc(u.store_name || "-")}</td><td>${esc(u.email || "-")}</td><td>${esc(u.plan || "free")}</td><td>${esc(u.subscription_status || "inactive")}</td><td>${u.expires_at ? new Date(u.expires_at).toLocaleDateString("ar-EG") : "-"}</td><td><button class="btn small" data-user="${u.user_id}" data-plan="${u.plan || "free"}" data-status="${u.subscription_status || "inactive"}">اختيار</button></td></tr>`
+    ).join("") || '<tr><td colspan="7">لا توجد نتائج.</td></tr>';
+    $("users").querySelectorAll("[data-user]").forEach(b => b.onclick = () => {
+      $("targetUser").value = b.dataset.user;
+      $("plan").value = b.dataset.plan;
+      $("status").value = b.dataset.status;
+    });
+  }
+  $("searchUsers").oninput = render;
+  $("activate").onclick = async () => {
+    const id = $("targetUser").value;
+    if (!id) { msg("adminMsg", "اختر تاجراً أولاً."); return; }
+    const { error } = await db.rpc("admin_set_subscription", {
+      target_user_id: id, target_plan: $("plan").value, target_status: $("status").value,
+      duration_days: Number($("days").value)
+    });
+    msg("adminMsg", error ? error.message : "تم تحديث الاشتراك.");
+    if (!error) load();
+  };
+  await load();
+}
+async function bootStore() {
+  if (!await need()) return;
+  const slug = new URLSearchParams(location.hash.split("?")[1] || "").get("slug") || new URLSearchParams(location.search).get("slug");
+  if (!slug) { msg("storeError", "رابط المتجر غير مكتمل."); return; }
+  const { data: st, error } = await db.from("public_stores").select("*").eq("slug", slug).maybeSingle();
+  if (error || !st) { msg("storeError", "المتجر غير موجود أو اشتراكه غير نشط."); return; }
+  document.title = st.name + " | تاجر ويب";
+  $("storeName").textContent = st.name;
+  $("storeDesc").textContent = st.description || "";
+  $("bannerText").textContent = st.banner_text || "اكتشف منتجاتنا";
+  document.documentElement.style.setProperty("--accent", st.theme_color || "#176b61");
+  document.documentElement.style.setProperty("--gold", st.secondary_color || "#d9a441");
+  document.body.style.fontFamily = `"${st.font_family || "Cairo"}",sans-serif`;
+  if (st.card_style === "square") document.querySelectorAll(".item").forEach(x => x.style.borderRadius = "3px");
+  const phone = (st.whatsapp || "").replace(/\D/g, "");
+  $("whatsapp").href = phone ? "https://wa.me/" + phone : "javascript:void(0)";
+  const { data: ps, error: pe } = await db.from("public_products").select("*").eq("store_id", st.id).order("created_at", { ascending: false });
+  if (pe) { msg("storeError", pe.message); return; }
+  $("productCount").textContent = (ps || []).length + " منتج";
+  $("publicProducts").innerHTML = (ps || []).map(p =>
+    `<article class="item">${p.image_url ? `<img loading="lazy" src="${esc(p.image_url)}" alt="${esc(p.name)}">` : ""}<h3>${esc(p.name)}</h3><p>${esc(p.description || "")}</p><strong>${Number(p.price).toFixed(2)} ج.م</strong><button class="btn full" data-order-product="${p.id}" data-order-name="${esc(p.name)}">اطلب الآن</button></article>`
+  ).join("") || "لا توجد منتجات متاحة حالياً.";
+  if (st.card_style === "square") document.querySelectorAll("#publicProducts .item").forEach(x => x.style.borderRadius = "4px");
+  let chosenProduct = null;
+  $("publicProducts").querySelectorAll("[data-order-product]").forEach(b => b.onclick = () => {
+    chosenProduct = b.dataset.orderProduct;
+    $("orderProduct").textContent = "المنتج: " + b.dataset.orderName;
+    $("orderQty").value = 1;
+    $("orderMsg").textContent = "";
+    $("orderDialog").showModal();
+  });
+  $("closeOrder").onclick = () => $("orderDialog").close();
+  $("orderForm").onsubmit = async e => {
+    e.preventDefault();
+    const { data, error } = await db.rpc("place_store_order", {
+      target_slug: slug, customer: $("customerName").value, phone: $("customerPhone").value,
+      address: $("customerAddress").value, cart: [{ product_id: chosenProduct, quantity: Number($("orderQty").value) }]
+    });
+    if (error) { msg("orderMsg", error.message); return; }
+    msg("orderMsg", "تم تسجيل طلبك بنجاح.\nرقم الطلب: " + data);
+    $("orderForm").reset();
+    setTimeout(() => $("orderDialog").close(), 1800);
+  };
+}
+async function bootPlanManager() {
+  if (!$("planManager")) return;
+  const { data: sessionData } = await db.auth.getSession();
+  if (!sessionData.session || (sessionData.session.user.email || "").toLowerCase() !== PLATFORM_OWNER_EMAIL.toLowerCase()) {
+    $("planManager").hidden = true; return;
+  }
+  let editing = null;
+  const say = t => msg("planMsg", t);
+  const escPlan = esc;
+  const reset = () => {
+    editing = null; $("planEditor").hidden = true; $("planCode").disabled = false;
+    ["planCode","planName","planPrice","planDuration","planLimit","planFeatures"].forEach(id => $(id).value = "");
+    $("planDuration").value = 30; $("planActive").value = "true"; say("");
+  };
+  async function load() {
+    const { data, error } = await db.from("plans").select("*").order("price_egp");
+    if (error) { $("plansList").textContent = error.message; return; }
+    $("plansList").innerHTML = (data || []).map(p => `<article class="panel"><b>${escPlan(p.name)}</b><p>${Number(p.price_egp).toLocaleString("ar-EG")} ج.م • ${p.duration_days} يوم</p><small>الحد: ${p.product_limit == null ? "غير محدود" : p.product_limit} منتج • ${p.active ? "مفعّلة" : "متوقفة"}</small><p>${escPlan(Object.entries(p.features || {}).map(([k,v]) => typeof v === "boolean" ? (v ? k : "") : String(v)).filter(Boolean).join("، "))}</p><button class="btn small" data-edit="${escPlan(p.code)}">تعديل</button> <button class="danger" data-toggle="${escPlan(p.code)}" data-active="${p.active}">${p.active ? "إيقاف" : "تفعيل"}</button> <button class="danger" data-delete="${escPlan(p.code)}">حذف</button></article>`).join("") || "لا توجد باقات.";
+    $("plansList").querySelectorAll("[data-edit]").forEach(b => b.onclick = () => {
+      const p = data.find(x => x.code === b.dataset.edit); editing = p.code; $("planEditor").hidden = false;
+      $("planCode").value = p.code; $("planCode").disabled = true; $("planName").value = p.name;
+      $("planPrice").value = p.price_egp; $("planDuration").value = p.duration_days;
+      $("planLimit").value = p.product_limit ?? ""; $("planActive").value = String(p.active);
+      $("planFeatures").value = Object.entries(p.features || {}).map(([k,v]) => typeof v === "boolean" ? (v ? k : "") : String(v)).filter(Boolean).join("\n");
+    });
+    $("plansList").querySelectorAll("[data-toggle]").forEach(b => b.onclick = async () => {
+      const { error } = await db.from("plans").update({ active: b.dataset.active !== "true" }).eq("code", b.dataset.toggle);
+      say(error?.message || "تم تحديث حالة الباقة"); await load();
+    });
+    $("plansList").querySelectorAll("[data-delete]").forEach(b => b.onclick = async () => {
+      if (!confirm("حذف الباقة نهائياً؟")) return;
+      const { error } = await db.from("plans").delete().eq("code", b.dataset.delete);
+      say(error?.message || "تم حذف الباقة"); await load();
+    });
+  }
+  $("newPlan").onclick = () => { reset(); $("planEditor").hidden = false; };
+  $("cancelPlan").onclick = reset;
+  $("savePlan").onclick = async () => {
+    const code = $("planCode").value.trim().toLowerCase(), name = $("planName").value.trim();
+    const price = Number($("planPrice").value), duration = Number($("planDuration").value);
+    const limit = $("planLimit").value === "" ? null : Number($("planLimit").value), features = {};
+    $("planFeatures").value.split("\n").map(x => x.trim()).filter(Boolean).forEach((x,i) => features["feature_" + (i+1)] = x);
+    if (!/^[a-z][a-z0-9_-]{1,39}$/.test(code) || !name || !Number.isFinite(price) || price < 0 || !Number.isInteger(duration) || duration < 1 || duration > 36500 || (limit !== null && (!Number.isInteger(limit) || limit < 0))) { say("راجع البيانات المدخلة."); return; }
+    const payload = { code, name, price_egp: price, duration_days: duration, product_limit: limit, features, active: $("planActive").value === "true" };
+    const { error } = editing ? await db.from("plans").update(payload).eq("code", editing) : await db.from("plans").insert(payload);
+    say(error ? error.message : "تم حفظ الباقة."); if (!error) { reset(); await load(); }
+  };
+  await load();
+}
+async function bootReset() {
+  const params = new URLSearchParams(location.search);
+  const code = params.get("code");
+  if (code) {
+    const { error } = await db.auth.exchangeCodeForSession(code);
+    if (error) { msg("resetMsg", "رابط الاستعادة غير صالح أو انتهت صلاحيته."); return; }
+  }
+  const { data } = await db.auth.getSession();
+  if (!data.session) { msg("resetMsg", "افتح رابط الاستعادة من أحدث رسالة بريد أو اطلب رابطاً جديداً."); return; }
+  $("resetForm").onsubmit = async e => {
+    e.preventDefault();
+    const a = $("newPassword").value, b = $("confirmPassword").value;
+    if (a.length < 8) { msg("resetMsg", "كلمة المرور يجب ألا تقل عن 8 أحرف."); return; }
+    if (a !== b) { msg("resetMsg", "كلمتا المرور غير متطابقتين."); return; }
+    const { error } = await db.auth.updateUser({ password: a });
+    msg("resetMsg", error ? error.message : "تم تغيير كلمة المرور بنجاح. يمكنك تسجيل الدخول.");
+    if (!error) { await db.auth.signOut(); $("resetForm").reset(); }
+  };
+}
+
+const pageTemplates = {"home": "<nav class=\"top\"><a class=\"brand\" href=\"#home\"><span class=\"logo\">ت</span> تاجر ويب</a><div><a href=\"#features\">المميزات</a><a href=\"#plans\">الباقات</a><a class=\"btn ghost\" href=\"#login\">دخول</a><a class=\"btn\" href=\"#signup\">ابدأ مجاناً</a></div></nav><main class=\"hero wrap\"><div><span class=\"eyebrow\">منصتك التجارية في مكان واحد</span><h1>حوّل فكرتك إلى <em>متجر إلكتروني</em> احترافي.</h1><p class=\"lead\">أنشئ متجرك، أضف منتجاتك، خصّص الألوان والخطوط، واستقبل طلبات عملائك من الموبايل بسهولة.</p><div class=\"actions\"><a class=\"btn\" href=\"#signup\">أنشئ متجرك الآن</a><a class=\"btn ghost\" href=\"#features\">اكتشف المميزات</a></div><div class=\"trust\"><span>✓ بدون خبرة برمجية</span><span>✓ تصميم متجاوب</span><span>✓ لوحة تحكم عربية</span></div></div><div class=\"hero-card\"><div class=\"mock-head\"><b>متجرك الإلكتروني</b><span class=\"pill\">متاح الآن</span></div><div class=\"mock-banner\"><small>تشكيلة الموسم</small><h2>اختار اللي يناسبك</h2><span>تسوق بسهولة وأمان</span></div><div class=\"mock-grid\"><div>🛍️<b>منتجات متنوعة</b><small>عرض منظم</small></div><div>📦<b>طلباتك</b><small>في مكان واحد</small></div><div>🎨<b>تصميمك</b><small>على ذوقك</small></div></div></div></main><section id=\"features\" class=\"wrap section\"><div class=\"section-title\"><span class=\"eyebrow\">كل ما تحتاجه</span><h2>أدوات تساعد تجارتك تكبر</h2></div><div class=\"features\"><article class=\"panel\"><i>🎨</i><h3>تخصيص كامل</h3><p>ألوان وخطوط وقوالب وصورة غلاف وشعار لكل متجر.</p></article><article class=\"panel\"><i>📦</i><h3>إدارة المنتجات</h3><p>صور وأسعار ومخزون وتصنيفات وخصومات.</p></article><article class=\"panel\"><i>🧾</i><h3>إدارة الطلبات</h3><p>تابع الطلبات وحالاتها وبيانات العملاء من لوحة واحدة.</p></article><article class=\"panel\"><i>📊</i><h3>إحصاءات</h3><p>تابع المنتجات والطلبات ومؤشرات متجرك.</p></article></div></section><section id=\"plans\" class=\"wrap section\"><div class=\"section-title\"><span class=\"eyebrow\">ابدأ على قد تجارتك</span><h2>باقات مرنة</h2><p>الأسعار والحدود قابلة للتعديل من لوحة مالك المنصة بعد الإعداد.</p></div><div class=\"plans\"><article class=\"panel\"><h3>مجاني</h3><strong>0 ج.م</strong><p>بداية مناسبة لتجربة المنصة.</p><a class=\"btn ghost\" href=\"#signup\">ابدأ مجاناً</a></article><article class=\"panel featured\"><span class=\"pill\">الأكثر اختياراً</span><h3>أساسي</h3><strong>59 ج.م <small>/ شهر</small></strong><p>إمكانات أكبر لمتجرك.</p><a class=\"btn\" href=\"#signup\">ابدأ الآن</a></article><article class=\"panel\"><h3>احترافي</h3><strong>149 ج.م <small>/ شهر</small></strong><p>للتجارة التي تتوسع.</p><a class=\"btn ghost\" href=\"#signup\">ابدأ الآن</a></article></div></section><footer class=\"wrap footer\">© <span id=\"year\"></span> تاجر ويب — جميع الحقوق محفوظة</footer>", "login": "<nav class=\"top\"><a class=\"brand\" href=\"#home\"><span class=\"logo\">ت</span> تاجر ويب</a><a href=\"#signup\">إنشاء حساب</a></nav><main class=\"auth wrap\"><form class=\"panel form\" id=\"loginForm\"><span class=\"eyebrow\">مرحباً بعودتك</span><h1>تسجيل الدخول</h1><label>البريد الإلكتروني<input id=\"email\" type=\"email\" required autocomplete=\"email\"></label><label>كلمة المرور<input id=\"password\" type=\"password\" required autocomplete=\"current-password\"></label><button class=\"btn full\">دخول إلى حسابي</button><button type=\"button\" class=\"text-btn\" id=\"forgot\">نسيت كلمة المرور؟</button><p id=\"msg\" class=\"msg\"></p></form></main>", "signup": "<nav class=\"top\"><a class=\"brand\" href=\"#home\"><span class=\"logo\">ت</span> تاجر ويب</a><a href=\"#login\">لديك حساب؟ دخول</a></nav><main class=\"auth wrap\"><form class=\"panel form\" id=\"signupForm\"><span class=\"eyebrow\">خطوة واحدة وتبدأ</span><h1>أنشئ حساب التاجر</h1><label>اسمك<input id=\"name\" required maxlength=\"80\"></label><label>اسم المتجر<input id=\"storeName\" required maxlength=\"80\"></label><label>رقم واتساب<input id=\"phone\" inputmode=\"tel\" placeholder=\"2010xxxxxxxx\"></label><label>البريد الإلكتروني<input id=\"email\" type=\"email\" required></label><label>كلمة المرور<input id=\"password\" type=\"password\" minlength=\"8\" required></label><button class=\"btn full\">إنشاء الحساب</button><p id=\"msg\" class=\"msg\"></p></form></main>", "dashboard": "<header class=\"top\"><a class=\"brand\" href=\"#home\"><span class=\"logo\">ت</span> تاجر ويب</a><div><a id=\"storeLink\" target=\"_blank\" class=\"btn ghost\" hidden>عرض المتجر ↗</a><button id=\"logout\" class=\"btn ghost\">خروج</button></div></header><main class=\"wrap workspace\"><div class=\"welcome\"><div><span class=\"eyebrow\">مساحة التاجر</span><h1 id=\"welcome\">لوحة التحكم</h1><p>أدر متجرك ومنتجاتك وطلباتك من هنا.</p></div><span class=\"pill\" id=\"subStatus\">جار التحميل</span></div><div class=\"stats\" id=\"stats\"></div><div class=\"tabs\"><button class=\"tab active\" data-tab=\"storePanel\">المتجر والتصميم</button><button class=\"tab\" data-tab=\"productsPanel\">المنتجات</button><button class=\"tab\" data-tab=\"ordersPanel\">الطلبات</button><button class=\"tab\" data-tab=\"settingsPanel\">الإعدادات</button></div><section id=\"storePanel\" class=\"tab-panel two-col\"><div class=\"panel\"><h2>بيانات المتجر</h2><label>اسم المتجر<input id=\"sname\" maxlength=\"80\"></label><label>وصف المتجر<textarea id=\"sdesc\" rows=\"3\"></textarea></label><label>رقم واتساب<input id=\"sphone\" inputmode=\"tel\"></label><label>رابط المتجر المختصر<input id=\"sslug\" maxlength=\"50\" placeholder=\"my-store\"></label><button id=\"saveStore\" class=\"btn\">حفظ بيانات المتجر</button><p id=\"storeMsg\" class=\"msg\"></p></div><div class=\"panel\"><h2>مظهر المتجر</h2><div class=\"two-col compact\"><label>اللون الأساسي<input id=\"scolor\" type=\"color\" value=\"#176b61\"></label><label>اللون المساعد<input id=\"ssecondary\" type=\"color\" value=\"#d9a441\"></label></div><label>الخط العربي<select id=\"sfont\"><option value=\"Cairo\">Cairo</option><option value=\"Tajawal\">Tajawal</option><option value=\"IBM Plex Sans Arabic\">IBM Plex Sans Arabic</option></select></label><label>نمط البطاقات<select id=\"scards\"><option value=\"rounded\">مستدير</option><option value=\"square\">مربع</option></select></label><label>رسالة الغلاف<input id=\"sbanner\" maxlength=\"100\" placeholder=\"أهلاً بك في متجرنا\"></label><button id=\"saveDesign\" class=\"btn\">حفظ التصميم</button><p id=\"designMsg\" class=\"msg\"></p><div class=\"preview\" id=\"preview\">معاينة شكل متجرك</div></div></section><section id=\"productsPanel\" class=\"tab-panel\" hidden><div class=\"panel\"><h2>إضافة منتج</h2><div class=\"form-grid\"><label>اسم المنتج<input id=\"pname\" maxlength=\"100\"></label><label>السعر بالجنيه<input id=\"price\" type=\"number\" min=\"0\" step=\"0.01\"></label><label>الكمية بالمخزون<input id=\"pstock\" type=\"number\" min=\"0\" value=\"0\"></label><label>التصنيف<input id=\"pcategory\" maxlength=\"60\" placeholder=\"عام\"></label><label class=\"wide\">رابط صورة المنتج<input id=\"pimage\" type=\"url\" placeholder=\"https://...\"></label><label class=\"wide\">الوصف<textarea id=\"pdesc\" rows=\"2\"></textarea></label></div><button id=\"addProduct\" class=\"btn\">إضافة المنتج</button><p id=\"productMsg\" class=\"msg\"></p></div><div class=\"panel\"><h2>منتجاتك</h2><div id=\"products\" class=\"list\">جار التحميل...</div></div></section><section id=\"ordersPanel\" class=\"tab-panel\" hidden><div class=\"panel\"><div class=\"row-between\"><h2>طلبات العملاء</h2><button id=\"refreshOrders\" class=\"btn ghost\">تحديث</button></div><div class=\"table-wrap\"><table><thead><tr><th>العميل</th><th>الهاتف</th><th>الإجمالي</th><th>الحالة</th><th>التاريخ</th><th>إجراء</th></tr></thead><tbody id=\"orders\"></tbody></table></div></div></section><section id=\"settingsPanel\" class=\"tab-panel\" hidden><div class=\"panel\"><h2>الاشتراك</h2><p id=\"subscriptionInfo\"></p><p>تفعيل الباقات وتجديدها يتم من مالك المنصة في النسخة الحالية.</p></div><div class=\"panel\"><h2>نسخ المنتجات</h2><button id=\"exportProducts\" class=\"btn ghost\">تصدير المنتجات CSV</button></div></section></main>", "admin": "<header class=\"top\"><a class=\"brand\" href=\"#home\"><span class=\"logo\">ت</span> تاجر ويب <span class=\"pill\">مالك المنصة</span></a><button id=\"logout\" class=\"btn ghost\">خروج</button></header><main class=\"wrap workspace\"><div class=\"welcome\"><div><span class=\"eyebrow\">إدارة مركزية</span><h1>لوحة مالك المنصة</h1><p>إدارة التجار والباقات والاشتراكات.</p></div></div><div id=\"stats\" class=\"stats\"></div><section class=\"panel\"><div class=\"row-between\"><h2>حسابات التجار</h2><input id=\"searchUsers\" class=\"search\" placeholder=\"بحث بالاسم أو البريد أو المتجر\"></div><div class=\"table-wrap\"><table><thead><tr><th>التاجر</th><th>المتجر</th><th>البريد</th><th>الباقة</th><th>الحالة</th><th>الانتهاء</th><th>اختيار</th></tr></thead><tbody id=\"users\"></tbody></table></div></section><section class=\"panel\"><h2>إدارة اشتراك التاجر المحدد</h2><div class=\"form-grid\"><label class=\"wide\">معرّف حساب التاجر (يتم تعبئته من زر اختيار)<input id=\"targetUser\" readonly></label><label>الباقة<select id=\"plan\"><option value=\"free\">مجاني</option><option value=\"starter\">أساسي</option><option value=\"business\">أعمال</option><option value=\"premium\">احترافي</option></select></label><label>الحالة<select id=\"status\"><option value=\"active\">مفعّل</option><option value=\"inactive\">موقوف</option></select></label><label>المدة بالأيام<input id=\"days\" type=\"number\" min=\"1\" max=\"3660\" value=\"30\"></label></div><button id=\"activate\" class=\"btn\">حفظ الاشتراك</button><p id=\"adminMsg\" class=\"msg\"></p></section><section class=\"panel\" id=\"planManager\"><div class=\"row-between\"><div><h2>إدارة الباقات</h2><p class=\"muted\">أضف وعدّل الأسعار والمميزات والحدود من هنا دون تعديل الكود.</p></div><button id=\"newPlan\" class=\"btn\">+ إضافة باقة</button></div><div id=\"planEditor\" hidden class=\"form-grid\"><label>كود الباقة (إنجليزي)<input id=\"planCode\" placeholder=\"gold\"></label><label>اسم الباقة<input id=\"planName\" placeholder=\"ذهبية\"></label><label>السعر بالجنيه<input id=\"planPrice\" type=\"number\" min=\"0\" step=\"0.01\" value=\"0\"></label><label>المدة بالأيام<input id=\"planDuration\" type=\"number\" min=\"1\" max=\"3660\" value=\"30\"></label><label>حد المنتجات<input id=\"planLimit\" type=\"number\" min=\"0\" placeholder=\"اتركه فارغًا بلا حد\"></label><label>الحالة<select id=\"planActive\"><option value=\"true\">مفعّلة</option><option value=\"false\">متوقفة</option></select></label><label class=\"wide\">المميزات (كل ميزة في سطر)<textarea id=\"planFeatures\" rows=\"4\" placeholder=\"تصميم مخصص\nتقارير متقدمة\"></textarea></label><div class=\"wide\"><button id=\"savePlan\" class=\"btn\">حفظ الباقة</button> <button id=\"cancelPlan\" class=\"btn ghost\">إلغاء</button><span id=\"planMsg\" class=\"msg\"></span></div></div><div id=\"plansList\" class=\"plans\"></div><p class=\"muted\">إيقاف الباقة يمنع ظهورها للاشتراكات الجديدة. حذف الباقة غير مسموح إذا كانت مرتبطة باشتراكات.</p></section></main>", "store": "<header class=\"store-nav\"><a class=\"brand\" href=\"#home\"><span class=\"logo\">ت</span> <span id=\"storeName\">المتجر</span></a><a id=\"whatsapp\" class=\"btn\" target=\"_blank\">تواصل واطلب عبر واتساب</a></header><main class=\"wrap store-main\"><section class=\"store-hero\"><span class=\"eyebrow\">تسوق أونلاين</span><h1 id=\"bannerText\">اكتشف منتجاتنا</h1><p id=\"storeDesc\"></p></section><div class=\"row-between\"><h2>منتجات المتجر</h2><span id=\"productCount\" class=\"pill\"></span></div><div id=\"publicProducts\" class=\"product-grid\"></div><p id=\"storeError\" class=\"msg\"></p><dialog id=\"orderDialog\" class=\"panel\" style=\"border:0;border-radius:20px;width:min(460px,92%);\"><form id=\"orderForm\"><h2>تأكيد الطلب</h2><p id=\"orderProduct\"></p><label>الاسم<input id=\"customerName\" required minlength=\"2\"></label><label>رقم الهاتف<input id=\"customerPhone\" required inputmode=\"tel\"></label><label>العنوان<textarea id=\"customerAddress\" rows=\"2\"></textarea></label><label>الكمية<input id=\"orderQty\" type=\"number\" min=\"1\" max=\"100\" value=\"1\" required></label><div class=\"actions\"><button class=\"btn\">إرسال الطلب</button><button type=\"button\" class=\"btn ghost\" id=\"closeOrder\">إلغاء</button></div><p id=\"orderMsg\" class=\"msg\"></p></form></dialog></main><footer class=\"footer wrap\">Powered by تاجر ويب</footer>", "reset": "<main class=\"auth wrap\"><form class=\"panel form\" id=\"resetForm\"><h1>كلمة مرور جديدة</h1><label>كلمة المرور الجديدة<input id=\"newPassword\" type=\"password\" minlength=\"8\" autocomplete=\"new-password\" required></label><label>تأكيد كلمة المرور<input id=\"confirmPassword\" type=\"password\" minlength=\"8\" autocomplete=\"new-password\" required></label><button class=\"btn full\">حفظ كلمة المرور</button><p id=\"resetMsg\" class=\"msg\"></p></form></main>"};
+function currentRoute() {
+  const raw = (new URLSearchParams(location.search).has("code") || location.hash.includes("type=recovery")) ? "reset" : (location.hash.replace(/^#/, "") || "home");
+  const [requested, query] = raw.split("?");
+  const name = (requested === "features" || requested === "plans") ? "home" : (pageTemplates[requested] ? requested : "home");
+  return { name, query: new URLSearchParams(query || ""), section: (requested === "features" || requested === "plans") ? requested : null };
+}
+async function renderRoute() {
+  const { name, query, section } = currentRoute();
+  document.body.innerHTML = pageTemplates[name];
+  document.title = ({home:"تاجر ويب",login:"تسجيل الدخول | تاجر ويب",signup:"إنشاء حساب | تاجر ويب",dashboard:"لوحة التاجر | تاجر ويب",admin:"إدارة المنصة | تاجر ويب",store:"المتجر | تاجر ويب",reset:"تعيين كلمة المرور | تاجر ويب"})[name];
+  if (name === "home") {
+    const y = $("year"); if (y) y.textContent = new Date().getFullYear();
+    if (section) setTimeout(() => document.getElementById(section)?.scrollIntoView({behavior:"smooth"}), 0);
+  }
+  if (name === "login" || name === "signup") await bootAuth();
+  if (name === "dashboard") await bootDashboard();
+  if (name === "admin") { await bootAdmin(); await bootPlanManager(); }
+  if (name === "store") await bootStore();
+  if (name === "reset") await bootReset();
+}
+
+window.addEventListener("hashchange", renderRoute);
+renderRoute();
+
+</script></body></html>
